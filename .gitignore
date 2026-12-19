@@ -1,0 +1,17 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model checkpoints (large binary .pt files)
+checkpoints/
+*.pt
+*.pth
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
